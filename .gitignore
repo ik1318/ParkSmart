@@ -1,0 +1,101 @@
+# ==============================================================================
+# Park Smart - Exhaustive .gitignore
+# Covers Python (FastAPI), Node (React Native/Expo), Docker, and OS artifacts.
+# ==============================================================================
+
+# --- System / OS ---
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+Attributes
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# --- Environment & Secrets ---
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+!.env.example
+
+# --- Node / Frontend (Expo) ---
+node_modules/
+.expo/
+.expo-shared/
+.web/
+web-build/
+dist/
+dist-*/
+build/
+expo-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# --- Python / Backend (FastAPI) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.nox/
+.tox/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+instance/
+local_settings.py
+
+# --- IDEs / Editors ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.project
+.sublime-project
+.sublime-workspace
+
+# --- Databases & Logs ---
+*.sqlite
+*.sqlite3
+*.db
+*.log
+backup.sql
+*-logs/
+
+# --- Project Specific (Cleanup Artifacts) ---
+.plan.txt
+pricing-results.txt
+task.md
+implementation_plan.md
+walkthrough.md
+docs/
+# Note: Keep the 'data/' folder if you want to share the public datasets.
+# If datasets are too large, uncomment below:
+# backend/data/*.csv
+# backend/data/*.gz

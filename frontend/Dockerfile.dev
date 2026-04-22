@@ -1,0 +1,11 @@
+FROM node:20-slim
+
+WORKDIR /app
+
+# Install dependencies (will be overridden by volume mount if node_modules exists)
+COPY package.json package-lock.json ./
+RUN npm ci
+
+EXPOSE 8081
+
+CMD ["npx", "expo", "start", "--web", "--port", "8081", "--host", "lan"]
